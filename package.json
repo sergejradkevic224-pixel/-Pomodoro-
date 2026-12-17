@@ -1,0 +1,12 @@
+{
+  "name": "pomodoro-timer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Таймер Pomodoro — учебная практика ПМ.01, тема 15",
+  "scripts": {
+    "test": "node tests/pomodoro.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
